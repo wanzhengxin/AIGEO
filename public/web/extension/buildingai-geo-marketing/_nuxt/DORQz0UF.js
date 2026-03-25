@@ -1,0 +1,1 @@
+import{f as n,d as o,o as t,a9 as a,b5 as c}from"#entry";const s={class:"min-h-screen bg-background"},d=n({__name:"default",setup(_){return(r,m)=>{const e=c;return t(),o("div",s,[a(e)])}}});export{d as default};

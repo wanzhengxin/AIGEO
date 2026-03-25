@@ -1,0 +1,1 @@
+INSERT INTO extension (id, identifier, name, status, alias_show, type, is_local, created_at, updated_at) VALUES (gen_random_uuid(), 'buildingai-geo-marketing', 'GEO营销推广', '1'::plugin_status_enum, true, 1, true, NOW(), NOW());

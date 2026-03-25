@@ -1,0 +1,1 @@
+import{a as t,b as r,u as a,c as n}from"#entry";function s(e){return a("/category",e)}function i(e){return t("/category",e)}function c(e){return t(`/category/${e}`)}function g(e,o){return r(`/category/${e}`,o)}function l(e){return n(`/category/${e}`)}function y(e){return a("/category/batch-delete",{ids:e})}export{c as a,g as b,s as c,i as d,y as e,l as f};
